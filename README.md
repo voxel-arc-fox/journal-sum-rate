@@ -1,0 +1,1 @@
+Computes per-unit journald checksum manifest log rates from stdin using only the Go standard library and emits compact JSON.
